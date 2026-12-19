@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noussair Abellouch · DBA Oracle & Ingénieur Middleware à Casablanca</title>
+<meta name="claude:search" content="Portfolio d'un DBA Oracle et ingénieur middleware à Casablanca, avec une scène 3D d'une plateforme de paiement où les données circulent entre trois blocs. On y parcourt son rôle de production, ses domaines d'intervention par onglets, ses compétences et son parcours. Style noir et blanc avec un vert menthe, façon CV en ligne ou site vitrine personnel.">
+<meta name="description" content="Noussair Abellouch, DBA Oracle et ingénieur infrastructure & middleware à Casablanca (Maroc). Oracle Database, RMAN, AWR, réplication Oracle GoldenGate, JBoss EAP, WebSphere, Linux, AIX et AWS RDS sur une plateforme de paiement électronique en production 24h/24.">
+<meta name="keywords" content="DBA Oracle, DBA Oracle Casablanca, administrateur base de données Oracle Maroc, Oracle GoldenGate, ingénieur middleware, JBoss EAP, WebSphere, AIX, Red Hat Linux, AWS RDS Oracle, RMAN, AWR, monétique, paiement électronique, ingénieur infrastructure Casablanca">
+<meta name="author" content="Noussair Abellouch">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Noussair Abellouch · DBA Oracle & Ingénieur Middleware">
+<meta property="og:description" content="DBA Oracle, GoldenGate, JBoss EAP, WebSphere, Linux / AIX et AWS sur une plateforme de paiement en production 24h/24. Casablanca, Maroc.">
+<meta property="profile:first_name" content="Noussair">
+<meta property="profile:last_name" content="Abellouch">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Noussair Abellouch · DBA Oracle & Ingénieur Middleware">
+<meta name="twitter:description" content="Oracle, GoldenGate, JBoss, WebSphere, Linux / AIX, AWS. Production de paiement 24h/24, Casablanca.">
+<link rel="canonical" href="https://noussairox.github.io/">
+<meta property="og:url" content="https://noussairox.github.io/">
+<meta name="theme-color" content="#0a0a0a">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "inLanguage": "fr",
+ "url": "https://noussairox.github.io/",
+ "mainEntity": {
+  "@type": "Person",
+  "name": "Noussair Abellouch",
+  "jobTitle": "DBA Oracle & Ingénieur Infrastructure et Middleware",
+  "worksFor": {"@type": "Organization", "name": "HPS (Hightech Payment Systems)"},
+  "address": {"@type": "PostalAddress", "addressLocality": "Casablanca", "addressCountry": "MA"},
+  "alumniOf": [
+   {"@type": "CollegeOrUniversity", "name": "EMSI (École Marocaine des Sciences de l'Ingénieur)"},
+   {"@type": "CollegeOrUniversity", "name": "École Supérieure de Technologie d'Essaouira"}
+  ],
+  "knowsLanguage": ["fr", "ar"],
+  "knowsAbout": ["Oracle Database", "Administration de bases de données Oracle", "Oracle RMAN", "Oracle AWR", "Oracle GoldenGate", "Amazon RDS for Oracle", "JBoss EAP", "IBM WebSphere", "IBM AIX", "Red Hat Enterprise Linux", "Scripts Shell", "SSL/TLS", "3-D Secure", "Monétique", "Paiement électronique", "Centreon", "Automic", "Java Spring Boot", "React", "Docker"],
+  "sameAs": ["https://www.linkedin.com/in/noussair-abellouch-775714200"]
+ }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0a0a);
+--ink:light-dark(#0a0a0a,#f2f2f2);
+--soft:light-dark(#545454,#a6a6a6);
+--line:light-dark(#e3e3e3,#242424);
+--panel:light-dark(#f5f5f4,#141414);
+--mint:#b8f5d0;
+--deep:#0a0a0a;
+--field:light-dark(#b8f5d0,#0e1310);
+--fieldInk:light-dark(#0a0a0a,#b8f5d0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.05;margin:0;letter-spacing:-.015em}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn:focus-visible,.links a:focus-visible,.tab:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:16px;height:62px}
+.brand{font:700 18px/1 "Space Grotesk",sans-serif;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px}
+.brand b{display:grid;place-items:center;width:32px;height:32px;background:var(--mint);color:var(--deep);border-radius:9px;font-size:14px}
+.links{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{flex:none;text-decoration:none;color:var(--soft);font-size:15px;padding:11px 12px;border-radius:9px}
+.links a:hover{color:var(--ink);background:var(--panel)}
+.links a.cta{background:var(--ink);color:var(--bg);margin-left:6px}
+@media(max-width:700px){.links a.opt{display:none}.brand span{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:calc(100svh - 63px)}
+.hero-text{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:56px clamp(16px,4vw,56px) 56px max(clamp(16px,4vw,40px),calc((100vw - 1240px)/2 + 40px))}
+.avail{display:inline-flex;align-items:center;gap:10px;align-self:flex-start;font-size:14px;font-weight:500;padding:7px 14px 7px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.avail i{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px color-mix(in srgb,#2fbf71 25%,transparent);flex:none}
+.hero h1{font-size:clamp(42px,5.6vw,72px);letter-spacing:-.03em}
+.hero h1 small{display:block;font-size:clamp(20px,2.3vw,28px);font-weight:500;letter-spacing:-.01em;margin-top:14px;color:var(--ink)}
+.lead{color:var(--soft);font-size:18px;max-width:33em;margin:0}
+.lead strong{color:var(--ink);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border-radius:13px;text-decoration:none;font-weight:600;border:1.5px solid var(--ink);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.stack{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--soft)}
+.stack span{padding:4px 10px;border:1px solid var(--line);border-radius:8px}
+
+.stage{position:relative;background:var(--field);color:var(--fieldInk);overflow:hidden;isolation:isolate}
+.stage::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 40%,transparent 55%,color-mix(in srgb,var(--field) 80%,#000 20%) 100%);pointer-events:none;z-index:1;opacity:.5}
+#scene{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.lbl{position:absolute;left:0;top:0;z-index:2;font:600 13px/1.2 Inter,sans-serif;color:var(--fieldInk);background:color-mix(in srgb,var(--field) 75%,transparent);border:1.5px solid currentColor;padding:6px 11px;border-radius:999px;white-space:nowrap;pointer-events:none;will-change:transform}
+.lbl.link{font-weight:500;border-style:dashed;font-size:12px}
+.cap{position:absolute;z-index:2;left:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,26px);right:clamp(14px,3vw,28px);margin:0;font-size:13.5px;line-height:1.45;color:var(--fieldInk);opacity:.85;max-width:30em}
+@media(max-width:940px){
+ .hero{grid-template-columns:1fr;min-height:auto}
+ .stage{order:-1;height:min(58svh,470px)}
+ .hero-text{padding:36px clamp(16px,4vw,40px) 48px}
+}
+
+/* figures */
+.figs{background:var(--deep);color:#f2f2f2}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.figs div.f{padding:30px 20px 30px 0;border-right:1px solid #262626;margin-right:20px}
+.figs div.f:last-child{border-right:0;margin-right:0}
+.figs strong{display:block;font:700 clamp(26px,3.2vw,40px)/1.05 "Space Grotesk",sans-serif;color:var(--mint)}
+.figs span{display:block;margin-top:8px;font-size:15px;color:#bdbdbd}
+@media(max-width:900px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div.f:nth-child(2){border-right:0;margin-right:0}.figs div.f{border-bottom:1px solid #262626}}
+@media(max-width:480px){.figs .wrap{grid-template-columns:1fr}.figs div.f{border-right:0;margin-right:0}}
+
+/* sections */
+section.band{padding:clamp(64px,9vw,112px) 0}
+section.band+section.band{border-top:1px solid var(--line)}
+.kick{display:inline-block;font-size:14px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--mint);color:var(--deep);margin-bottom:18px}
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:44px}
+.head h2{font-size:clamp(34px,4.6vw,56px)}
+.head p{color:var(--soft);margin:0;font-size:17.5px}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+
+/* HPS */
+.hps{background:var(--deep);color:#f2f2f2;--line:#262626;--soft:#b4b4b4;--panel:#141414;--ink:#f2f2f2;--bg:#0a0a0a}
+.hps .head p strong{color:#fff}
+.org{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:center;padding:26px clamp(18px,3vw,32px);border:1px solid var(--line);border-radius:22px;margin-bottom:28px;background:linear-gradient(135deg,#121512,#0a0a0a 60%)}
+.org h3{font-size:clamp(24px,2.6vw,32px)}
+.org p{margin:6px 0 0;color:var(--soft)}
+.org .since{font:600 15px/1.3 Inter,sans-serif;text-align:right;color:var(--mint)}
+.org .since span{display:block;color:var(--soft);font-weight:400}
+@media(max-width:700px){.org{grid-template-columns:1fr}.org .since{text-align:left}}
+
+.arch{border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3.4vw,40px);margin-bottom:56px;background:radial-gradient(90% 70% at 15% 0%,#122018,#0a0a0a 70%)}
+.arch-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 40px;align-items:end;margin-bottom:26px}
+.arch-head h3{font-size:clamp(24px,2.8vw,34px)}
+.arch-head p{margin:0;color:var(--soft)}
+@media(max-width:800px){.arch-head{grid-template-columns:1fr}}
+.flow{display:flex;flex-direction:column;align-items:center;margin-bottom:6px}
+.ext{text-align:center;padding:12px 20px;border:1.5px dashed #555;border-radius:14px;max-width:420px}
+.ext b{display:block;font:600 16px/1.3 "Space Grotesk",sans-serif}
+.ext span{font-size:14px;color:var(--soft)}
+.down{width:2px;height:26px;background:linear-gradient(var(--mint),transparent);position:relative;overflow:hidden}
+.sites{display:grid;grid-template-columns:minmax(0,1fr) 110px minmax(0,.42fr);align-items:stretch;gap:0}
+.site{border:1.5px solid #3a3a3a;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;position:relative}
+.site-t{font:600 13.5px/1 Inter,sans-serif;color:var(--soft);margin-bottom:2px}
+.site.dr{justify-content:center;border-style:dashed}
+.layer{display:grid;grid-template-columns:96px repeat(auto-fit,minmax(0,1fr));gap:10px;align-items:stretch}
+.layer em{font-style:normal;font-size:13px;color:var(--soft);align-self:center}
+.bx{border:1px solid #333;background:#141414;border-radius:12px;padding:12px 14px}
+.bx b{display:block;font:600 15.5px/1.25 "Space Grotesk",sans-serif}
+.bx span{display:block;font-size:13.5px;line-height:1.4;color:var(--soft);margin-top:3px}
+.bx.me{background:var(--mint);border-color:var(--mint);color:var(--deep)}
+.bx.me span{color:#24412f}
+.gg{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border-radius:12px;padding:8px 6px;position:relative;color:var(--mint);border:1.5px dashed var(--mint)}
+.gg b{font:600 14px/1.2 "Space Grotesk",sans-serif}
+.gg span{font-size:12px;opacity:.85}
+.gg i{position:absolute;top:50%;left:-6px;width:10px;height:10px;border-radius:2px;background:var(--mint);animation:ggm 2.4s ease-in-out infinite alternate}
+.gg i.r{left:auto;right:-6px;animation-direction:alternate-reverse}
+@keyframes ggm{from{transform:translate(0,-50%)}to{transform:translate(8px,-50%)}}
+.dg{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:0 8px}
+.dg span{font:600 14px/1.2 "Space Grotesk",sans-serif}
+.dg small{font-size:12px;color:var(--soft);line-height:1.3}
+.dg i{display:block;width:100%;height:2px;background:repeating-linear-gradient(90deg,var(--soft) 0 6px,transparent 6px 11px);position:relative}
+.dg i::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--soft);border-right:0}
+.arch-note{margin:16px 0 0;font-size:13.5px;color:var(--soft)}
+@media(max-width:900px){
+ .sites{grid-template-columns:1fr}
+ .dg{padding:12px 0}.dg i{width:2px;height:28px;background:repeating-linear-gradient(180deg,var(--soft) 0 6px,transparent 6px 11px)}
+ .dg i::after{right:-4px;top:auto;bottom:-1px;border:5px solid transparent;border-top:7px solid var(--soft);border-bottom:0}
+}
+@media(max-width:620px){
+ .layer{grid-template-columns:1fr}
+ .layer em{margin-top:4px}
+ .gg{padding:10px}.gg i{display:none}
+}
+
+.tabs{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:28px}
+.tablist{display:flex;flex-direction:column;gap:6px}
+.tab{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 16px;border-radius:13px;color:var(--soft);font-weight:500;border:1px solid transparent}
+.tab svg{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab:hover{color:#fff;background:var(--panel)}
+.tab[aria-selected=true]{background:var(--mint);color:var(--deep)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3.4vw,40px);min-height:100%}
+.panel h3{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+.panel .why{color:var(--soft);font-size:17px;margin:0 0 22px;max-width:40em}
+.panel ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
+.panel li{position:relative;padding-left:30px}
+.panel li::before{content:"";position:absolute;left:0;top:.35em;width:18px;height:18px;border-radius:6px;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230a0a0a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12 5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:860px){.tabs{grid-template-columns:1fr}.tablist{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(-1*clamp(16px,4vw,40px));padding:0 clamp(16px,4vw,40px)}.tablist::-webkit-scrollbar{display:none}.tab{flex:none;scroll-snap-align:start;border-color:var(--line)}}
+
+/* value */
+.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.val{padding:26px 22px;border-radius:20px;border:1.5px solid var(--line);display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.val:hover{border-color:var(--ink);transform:translateY(-3px)}
+.val b{width:56px;height:56px;border-radius:15px;background:var(--mint);color:var(--deep);display:grid;place-items:center;font:700 21px/1 "Space Grotesk",sans-serif}
+.val h3{font-size:21px}
+.val p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:1000px){.vals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+
+/* skills */
+.skg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.sr{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:8px 24px;padding:20px 0;border-top:1px solid var(--line)}
+.sr h3{font-size:18px;padding-top:4px}
+@media(max-width:900px){.skg{grid-template-columns:1fr}}
+@media(max-width:520px){.sr{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{display:grid;position:relative;max-width:880px}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.st{position:relative;padding:0 0 34px 44px}
+.st:last-child{padding-bottom:0}
+.st::before{content:"";position:absolute;top:5px;left:0;width:20px;height:20px;border-radius:6px;background:var(--bg);border:2px solid var(--ink)}
+.st.now::before{background:var(--mint)}
+.st .y{font-size:14.5px;color:var(--soft)}
+.st h3{font-size:21px;margin:4px 0 4px}
+.st p{margin:0;color:var(--soft)}
+
+/* contact */
+.contact{background:var(--field);color:var(--fieldInk)}
+.contact .kick{background:var(--fieldInk);color:var(--field)}
+.contact h2{font-size:clamp(36px,5vw,64px);max-width:14em}
+.contact p{font-size:18px;max-width:34em;margin:18px 0 30px;opacity:.85}
+.contact .btn{border-color:currentColor}
+.contact .btn.main{background:var(--fieldInk);color:var(--field)}
+footer{padding:28px 0;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}
+.reveal.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <nav aria-label="Navigation principale">
+   <a class="brand" href="#top"><b>NA</b><span>Noussair Abellouch</span></a>
+   <div class="links">
+    <a href="#hps">Expérience HPS</a>
+    <a class="opt" href="#atouts">Atouts</a>
+    <a href="#competences">Compétences</a>
+    <a class="opt" href="#parcours">Parcours</a>
+    <a class="cta" href="#contact">Contact</a>
+   </div>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero" aria-labelledby="titre">
+  <div class="hero-text">
+   <span class="avail"><i></i>Ouvert aux opportunités · Casablanca, Rabat ou télétravail</span>
+   <h1 id="titre">Noussair Abellouch<small>DBA Oracle &amp; Ingénieur Infrastructure / Middleware</small></h1>
+   <p class="lead">Chez <strong>HPS</strong>, éditeur de la plateforme de paiement <strong>PowerCARD</strong>, je fais tourner 24h/24 les bases Oracle, la réplication GoldenGate et les serveurs d'applications qui traitent les paiements par carte de banques dans plusieurs pays.</p>
+   <div class="btns">
+    <a class="btn main" href="https://www.linkedin.com/in/noussair-abellouch-775714200" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Me contacter sur LinkedIn</a>
+    <a class="btn" href="#hps">Voir mon expérience</a>
+   </div>
+   <div class="stack" aria-label="Technologies principales"><span>Oracle</span><span>GoldenGate</span><span>JBoss EAP</span><span>WebSphere</span><span>AIX</span><span>Red Hat</span><span>AWS RDS</span></div>
+  </div>
+  <div class="stage" role="img" aria-label="Plateforme de paiement en 3D : back-office, front-office et serveur 3-D Secure, reliés par des flux de données et une réplication GoldenGate">
+   <canvas id="scene"></canvas>
+   <div id="labels"></div>
+   <p class="cap">La chaîne que j'administre : back-office, front-office et 3-D Secure, avec des données répliquées en continu.</p>
+  </div>
+ </section>
+
+ <div class="figs" aria-label="Chiffres clés">
+  <div class="wrap">
+   <div class="f"><strong>24h/24</strong><span>Production de paiement, astreinte comprise</span></div>
+   <div class="f"><strong>3 couches</strong><span>Back-office, front-office et 3-D Secure</span></div>
+   <div class="f"><strong>4 niveaux</strong><span>Environnements de test, recette, préproduction et production</span></div>
+   <div class="f"><strong>Sur site + AWS</strong><span>AIX, Red Hat et Oracle sur AWS RDS</span></div>
+  </div>
+ </div>
+
+ <section class="band hps" id="hps" aria-labelledby="t-hps">
+  <div class="wrap">
+   <div class="head reveal">
+    <div><span class="kick">Expérience principale</span><h2 id="t-hps">Ce que je fais chez HPS</h2></div>
+    <p>Quand un client paie avec sa carte, la transaction traverse des systèmes que j'administre. Mon rôle : <strong>qu'ils restent disponibles, rapides et sûrs</strong>, de jour comme de nuit.</p>
+   </div>
+
+   <div class="org reveal">
+    <div>
+     <h3>Ingénieur Infrastructure &amp; Middleware</h3>
+     <p>HPS (Hightech Payment Systems), éditeur de la plateforme monétique PowerCARD · équipe Infrastructure · intitulé interne : MW &amp; Application Administrator</p>
+    </div>
+    <div class="since">Depuis mars 2026<span>Casablanca, Maroc</span></div>
+   </div>
+
+   <div class="arch reveal" aria-labelledby="t-arch">
+    <div class="arch-head">
+     <h3 id="t-arch">L'architecture dans laquelle j'interviens</h3>
+     <p>Schéma simplifié d'une plateforme de paiement par carte. Les blocs en vert sont ceux que j'administre.</p>
+    </div>
+    <div class="flow">
+     <div class="ext"><b>Paiements entrants</b><span>Cartes en magasin, distributeurs, achats en ligne</span></div>
+     <div class="down" aria-hidden="true"></div>
+    </div>
+    <div class="sites">
+     <div class="site">
+      <div class="site-t">Site de production</div>
+      <div class="layer"><em>Accès</em>
+       <div class="bx"><b>Switch monétique</b><span>Routage et autorisation des transactions</span></div>
+       <div class="bx me"><b>3-D Secure (ACS)</b><span>Authentification des paiements en ligne, certificats</span></div>
+      </div>
+      <div class="layer"><em>Applications</em>
+       <div class="bx me"><b>Front-office</b><span>Autorisations en temps réel · JBoss EAP</span></div>
+       <div class="bx me"><b>Back-office</b><span>Cartes, comptes, traitements de nuit · JBoss, WebSphere</span></div>
+      </div>
+      <div class="layer"><em>Données</em>
+       <div class="bx me"><b>Base Oracle FE</b><span>Oracle 19c</span></div>
+       <div class="gg me" aria-label="Réplication bidirectionnelle GoldenGate"><i></i><b>GoldenGate</b><span>dans les deux sens</span><i class="r"></i></div>
+       <div class="bx me"><b>Base Oracle BO</b><span>Oracle 19c</span></div>
+      </div>
+      <div class="layer"><em>Systèmes</em>
+       <div class="bx me"><b>AIX · Red Hat · AWS</b><span>Serveurs, stockage, supervision, ordonnancement</span></div>
+      </div>
+     </div>
+     <div class="dg"><span>Data Guard</span><i aria-hidden="true"></i><small>copie continue des bases</small></div>
+     <div class="site dr">
+      <div class="site-t">Site de secours</div>
+      <div class="bx"><b>Reprise après sinistre</b><span>Copie des bases et des applications, prête à prendre le relais si la production tombe</span></div>
+     </div>
+    </div>
+    <p class="arch-note">Schéma générique, sans noms de clients, de sites ou de serveurs.</p>
+   </div>
+
+   <div class="tabs reveal">
+    <div class="tablist" role="tablist" aria-label="Mes domaines d'intervention" id="tablist"></div>
+    <div class="panel" role="tabpanel" id="panel" tabindex="0"></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band" id="atouts" aria-labelledby="t-atouts">
+  <div class="wrap">
+   <div class="head reveal">
+    <div><span class="kick">Pourquoi moi</span><h2 id="t-atouts">Ce que j'apporte à une équipe</h2></div>
+    <p>Un profil d'ingénieur qui connaît à la fois la production critique et le code des applications qu'il héberge.</p>
+   </div>
+   <div class="vals" id="vals"></div>
+  </div>
+ </section>
+
+ <section class="band" id="competences" aria-labelledby="t-comp">
+  <div class="wrap">
+   <div class="head reveal">
+    <div><span class="kick">Compétences</span><h2 id="t-comp">DBA Oracle, middleware et systèmes</h2></div>
+    <p>Les outils que j'utilise en production, sur site et dans le cloud.</p>
+   </div>
+   <div class="skg reveal" id="skg"></div>
+  </div>
+ </section>
+
+ <section class="band" id="parcours" aria-labelledby="t-parc">
+  <div class="wrap">
+   <div class="head reveal">
+    <div><span class="kick">Parcours</span><h2 id="t-parc">Du développement à la production</h2></div>
+    <p>Une formation d'ingénieur et une première expérience de développeur, puis le choix de l'infrastructure.</p>
+   </div>
+   <div class="tl reveal">
+    <div class="st now"><div class="y">Depuis mars 2026 · HPS, Casablanca</div><h3>Ingénieur Infrastructure &amp; Middleware</h3><p>DBA Oracle, réplication GoldenGate, JBoss et WebSphere sur une plateforme de paiement en production.</p></div>
+    <div class="st"><div class="y">Déc. 2025 – mars 2026 · Indépendant</div><h3>Développeur web freelance</h3><p>Applications React pour des clients, de la maquette à la mise en ligne.</p></div>
+    <div class="st"><div class="y">Avril – sept. 2025 · RadiArt Agency, Essaouira</div><h3>Développeur Full Stack, stage de fin d'études</h3><p>Applications web en Java Spring Boot et React, conteneurisées avec Docker.</p></div>
+    <div class="st"><div class="y">2025 · EMSI</div><h3>Diplôme d'ingénieur en informatique</h3><p>Filière MIAGE (méthodes informatiques appliquées à la gestion des entreprises).</p></div>
+    <div class="st"><div class="y">EST Essaouira</div><h3>Licence professionnelle et DUT</h3><p>Ingénierie des systèmes informatiques et logiciels.</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="band contact" id="contact" aria-labelledby="t-contact">
+  <div class="wrap">
+   <span class="kick">Contact</span>
+   <h2 id="t-contact">Vous cherchez un DBA Oracle ou un ingénieur middleware ?</h2>
+   <p>Je suis ouvert à un poste de DBA Oracle, d'ingénieur middleware ou d'ingénieur infrastructure, à Casablanca, Rabat ou en télétravail. Écrivez-moi sur LinkedIn.</p>
+   <div class="btns">
+    <a class="btn main" href="https://www.linkedin.com/in/noussair-abellouch-775714200" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg>Me contacter sur LinkedIn</a>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Noussair Abellouch · DBA Oracle &amp; Ingénieur Middleware</span><span>Casablanca, Maroc</span></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+ const svg = p => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+ const IC = {
+  db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  sync:'<path d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2M20 4v4h-4M4 20v-4h4"/>',
+  layers:'<path d="M12 3 2 8l10 5 10-5-10-5zM2 13l10 5 10-5M2 17.5l10 5 10-5"/>',
+  lock:'<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>',
+  term:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3M13 15h4"/>',
+  rocket:'<path d="M5 19c1-3 3-5 5-6M14 4c3 0 6 3 6 6l-7 7-6-6 7-7zM15 9h.01"/>',
+  pulse:'<path d="M3 12h4l3-7 4 14 3-7h4"/>'
+ };
+ const domains = [
+  {i:'db',t:'Bases Oracle',w:'Je veille sur les bases qui stockent les cartes, les comptes et les transactions.',l:[
+   'Suivi et extension des tablespaces avant qu\'ils ne saturent',
+   'Analyse des lenteurs et des sessions bloquantes avec les rapports AWR',
+   'Sauvegardes RMAN et gestion de la rétention des archives',
+   'Administration de bases Oracle sur AWS RDS',
+   'Droits d\'accès, comptes et paramétrage des bases'],c:['Oracle Database','RMAN','AWR','AWS RDS','SQL']},
+  {i:'sync',t:'Réplication GoldenGate',w:'Le back-office et le front-office doivent garder les mêmes données, en continu.',l:[
+   'Mise en place de réplications Oracle GoldenGate, y compris bidirectionnelles sur AWS RDS',
+   'Ajout de nouvelles tables à la réplication lors des évolutions de la plateforme',
+   'Reprise après incident : processus arrêtés, désynchronisations, espace disque saturé',
+   'Surveillance des retards de réplication'],c:['Oracle GoldenGate','Extract / Replicat','Mode intégré','AWS RDS']},
+  {i:'layers',t:'Middleware',w:'Les serveurs d\'applications qui exposent les services de la plateforme.',l:[
+   'Administration de JBoss EAP 7.4 et 8, et d\'IBM WebSphere',
+   'Déploiement des applications et clonage d\'environnements complets',
+   'Diagnostic des pools de connexions et des erreurs de démarrage',
+   'Chiffrement des mots de passe et gestion des coffres de secrets'],c:['JBoss EAP','WebSphere','Java','JDBC','Vault']},
+  {i:'lock',t:'Sécurité et certificats',w:'Les paiements doivent être chiffrés et authentifiés de bout en bout.',l:[
+   'Installation et renouvellement de certificats SSL/TLS et de keystores',
+   'Certificats 3-D Secure des réseaux de cartes',
+   'Clés de signature et de chiffrement JWT / JWE pour les API',
+   'Correction de vulnérabilités relevées par les scans de sécurité'],c:['SSL/TLS','Keystores','3-D Secure','JWT / JWE','HSM']},
+  {i:'term',t:'Systèmes AIX et Linux',w:'Des serveurs Unix et Linux stables, qui ne tombent pas faute de place.',l:[
+   'Extension de systèmes de fichiers avec LVM sur AIX et Red Hat',
+   'Scripts Shell de rotation et d\'archivage des traces, planifiés en crontab',
+   'Scripts de supervision de la mémoire pour Centreon',
+   'Diagnostic réseau et système lors des incidents'],c:['IBM AIX','Red Hat Linux','LVM','Shell','Crontab']},
+  {i:'rocket',t:'Mises en production',w:'Faire évoluer la plateforme sans interrompre les paiements.',l:[
+   'Patch management et mises en production sur le back-office, le front-office et le 3-D Secure',
+   'Plans d\'intervention avec retour arrière préparé',
+   'Installation de nouveaux modules et montées de version de serveurs',
+   'Coordination avec les équipes applicatives et les chefs de projet'],c:['Patch management','Mise en production','Rollback']},
+  {i:'pulse',t:'Exploitation 24h/24',w:'Être là quand un incident survient, même la nuit.',l:[
+   'Astreinte et interventions de nuit sur la production',
+   'Supervision Centreon et ordonnancement des traitements avec Automic',
+   'Études de dimensionnement CPU, mémoire et disque des environnements de production',
+   'Rédaction de procédures pour les équipes'],c:['Centreon','Automic','Capacity planning','Astreinte']}
+ ];
+ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const tl = document.getElementById('tablist'), panel = document.getElementById('panel');
+ tl.innerHTML = domains.map((d, k) => `<button class="tab" role="tab" id="tab${k}" aria-controls="panel" aria-selected="${k===0}" tabindex="${k===0?0:-1}">${svg(IC[d.i])}${esc(d.t)}</button>`).join('');
+ const tabs = [...tl.querySelectorAll('.tab')];
+ function show(k, focus) {
+  const d = domains[k];
+  tabs.forEach((b, j) => { b.setAttribute('aria-selected', j === k); b.tabIndex = j === k ? 0 : -1; });
+  panel.setAttribute('aria-labelledby', 'tab' + k);
+  panel.innerHTML = `<h3>${esc(d.t)}</h3><p class="why">${esc(d.w)}</p><ul>${d.l.map(x => `<li>${esc(x)}</li>`).join('')}</ul><div class="chips">${d.c.map(x => `<span>${esc(x)}</span>`).join('')}</div>`;
+  if (focus) { tabs[k].focus(); tabs[k].scrollIntoView({block:'nearest', inline:'nearest'}); }
+ }
+ tabs.forEach((b, k) => b.addEventListener('click', () => show(k)));
+ tl.addEventListener('keydown', e => {
+  const k = tabs.indexOf(document.activeElement); if (k < 0) return;
+  const n = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key];
+  if (n) { e.preventDefault(); show((k + n + tabs.length) % tabs.length, true); }
+ });
+ show(0);
+
+ const vals = [
+  ['24h','Habitué à la production critique','Je travaille sur des systèmes de paiement qui ne doivent jamais s\'arrêter, avec astreinte et interventions de nuit.'],
+  ['GG','Réplication GoldenGate','Je mets en place et je répare des réplications Oracle, y compris dans les deux sens et sur AWS.'],
+  ['</>','Double profil dev et infra','Ancien développeur Java et React : je comprends les applications que j\'héberge et je parle la langue des développeurs.'],
+  ['AWS','Sur site et dans le cloud','AIX, Red Hat et Oracle sur AWS RDS : je passe d\'un monde à l\'autre sans perdre le fil.']
+ ];
+ document.getElementById('vals').innerHTML = vals.map(([b, t, p]) => `<div class="val reveal"><b aria-hidden="true">${esc(b)}</b><h3>${esc(t)}</h3><p>${esc(p)}</p></div>`).join('');
+
+ const skills = [
+  ['Bases de données','Oracle Database, RMAN, AWR, SQL, Oracle sur AWS RDS'],
+  ['Réplication','Oracle GoldenGate (Extract, Replicat, bidirectionnel)'],
+  ['Middleware','JBoss EAP 7.4 / 8, IBM WebSphere'],
+  ['Sécurité','SSL/TLS, keystores, 3-D Secure, JWT / JWE'],
+  ['Systèmes','IBM AIX, Red Hat Enterprise Linux, LVM, Shell'],
+  ['Exploitation','Centreon, Automic, patch management, astreinte'],
+  ['Cloud','AWS (RDS, EC2)'],
+  ['Développement','Java Spring Boot, React, Docker, Git'],
+  ['Langues','Français courant, arabe']
+ ];
+ document.getElementById('skg').innerHTML = skills.map(([h, p]) => `<div class="sr"><h3>${esc(h)}</h3><div>${esc(p)}</div></div>`).join('');
+
+ const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); ro.unobserve(e.target); } }), {threshold:.1});
+ document.querySelectorAll('.reveal').forEach(el => ro.observe(el));
+
+ /* 3D scene: payment platform */
+ const canvas = document.getElementById('scene'), stage = canvas.parentElement, lab = document.getElementById('labels');
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (window.THREE) {
+  const small = innerWidth < 700;
+  const renderer = new THREE.WebGLRenderer({canvas, antialias:true, alpha:true});
+  renderer.setPixelRatio(Math.min(devicePixelRatio || 1, small ? 1.5 : 2));
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(40, 1, .1, 100);
+  const world = new THREE.Group(); scene.add(world);
+  const mats = [];
+  const line = o => { const m = new THREE.LineBasicMaterial({transparent:true, opacity:o}); mats.push(m); return m; };
+  const fill = o => { const m = new THREE.MeshBasicMaterial({transparent:true, opacity:o, depthWrite:false}); mats.push(m); return m; };
+  const edges = (geo, mat) => new THREE.LineSegments(new THREE.EdgesGeometry(geo), mat);
+
+  const grid = new THREE.GridHelper(14, 28); grid.material = line(.12); grid.position.y = -.02; world.add(grid);
+
+  const sites = [
+   {name:'Back-office', p:new THREE.Vector3(-2.3, 0, .9)},
+   {name:'Front-office', p:new THREE.Vector3(2.3, 0, .9)},
+   {name:'3-D Secure', p:new THREE.Vector3(0, 0, -2.2)}
+  ];
+  const leds = [];
+  sites.forEach(s => {
+   const g = new THREE.Group(); g.position.copy(s.p); world.add(g);
+   const pad = new THREE.CylinderGeometry(1.05, 1.05, .08, 6);
+   const padMesh = new THREE.Mesh(pad, fill(.14)); padMesh.position.y = .04; g.add(padMesh);
+   const padE = edges(pad, line(.9)); padE.position.y = .04; g.add(padE);
+   for (let r = 0; r < 4; r++) {
+    const b = new THREE.BoxGeometry(.62, .2, .46);
+    const m = new THREE.Mesh(b, fill(.1)); m.position.set(-.3, .2 + r * .24, 0); g.add(m);
+    const e = edges(b, line(.95)); e.position.copy(m.position); g.add(e);
+    leds.push(new THREE.Vector3(-.06, .2 + r * .24, .24).add(s.p));
+   }
+   for (let d = 0; d < 3; d++) {
+    const c = new THREE.CylinderGeometry(.3, .3, .2, 22);
+    const e = edges(c, line(.8)); e.position.set(.48, .2 + d * .25, .1); g.add(e);
+    const m = new THREE.Mesh(c, fill(.12)); m.position.copy(e.position); g.add(m);
+   }
+   s.top = new THREE.Vector3(0, 1.35, 0).add(s.p);
+  });
+  const ledGeo = new THREE.BufferGeometry().setFromPoints(leds);
+  const ledMat = new THREE.PointsMaterial({size:.07, transparent:true}); mats.push(ledMat);
+  world.add(new THREE.Points(ledGeo, ledMat));
+
+  const links = [
+   {a:0, b:1, h:1.7, name:'GoldenGate', n:9},
+   {a:1, b:2, h:1.3, name:'', n:6},
+   {a:0, b:2, h:1.3, name:'', n:6}
+  ];
+  const packets = [];
+  links.forEach(L => {
+   const A = sites[L.a].p.clone().setY(.95), B = sites[L.b].p.clone().setY(.95);
+   const M = A.clone().add(B).multiplyScalar(.5); M.y += L.h;
+   L.curve = new THREE.QuadraticBezierCurve3(A, M, B);
+   world.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(L.curve.getPoints(60)), line(.45)));
+   for (let k = 0; k < L.n; k++) packets.push({c:L.curve, t:k / L.n, dir:k % 2 ? 1 : -1, s:.0035 + Math.random() * .002});
+   L.mid = L.curve.getPoint(.5).add(new THREE.Vector3(0, .25, 0));
+  });
+  const pGeo = new THREE.BufferGeometry(), pPos = new Float32Array(packets.length * 3);
+  pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+  const pMat = new THREE.PointsMaterial({size: small ? .17 : .14}); mats.push(pMat);
+  world.add(new THREE.Points(pGeo, pMat));
+
+  const D = small ? 120 : 220, dPos = new Float32Array(D * 3);
+  for (let k = 0; k < D; k++) { dPos[k*3] = (Math.random() - .5) * 14; dPos[k*3+1] = Math.random() * 5; dPos[k*3+2] = (Math.random() - .5) * 14; }
+  const dGeo = new THREE.BufferGeometry(); dGeo.setAttribute('position', new THREE.BufferAttribute(dPos, 3));
+  const dMat = new THREE.PointsMaterial({size:.03, transparent:true, opacity:.5}); mats.push(dMat);
+  world.add(new THREE.Points(dGeo, dMat));
+
+  const mk = (cls, txt) => { const el = document.createElement('span'); el.className = cls; el.textContent = txt; lab.appendChild(el); return el; };
+  const tags = sites.map(s => ({v:s.top, el:mk('lbl', s.name)}))
+   .concat(links.filter(L => L.name).map(L => ({v:L.mid, el:mk('lbl link', 'Réplication ' + L.name)})));
+
+  function colors() {
+   const c = new THREE.Color(getComputedStyle(stage).color);
+   mats.forEach(m => m.color.copy(c));
+  }
+  colors();
+  new MutationObserver(colors).observe(document.documentElement, {attributes:true, attributeFilter:['data-theme','class','style']});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', colors);
+
+  let W = 1, H = 1;
+  function size() {
+   W = stage.clientWidth; H = stage.clientHeight;
+   renderer.setSize(W, H, false);
+   camera.aspect = W / H;
+   const far = W / H < 1 ? 13.5 - 3 * (W / H) : 9.2;
+   camera.position.set(0, far * .55, far);
+   camera.lookAt(0, .7, -.2);
+   camera.updateProjectionMatrix();
+  }
+
+  let tx = 0, ty = 0, mx = 0, my = 0;
+  stage.addEventListener('pointermove', e => {
+   const r = stage.getBoundingClientRect();
+   tx = (e.clientX - r.left) / r.width - .5; ty = (e.clientY - r.top) / r.height - .5;
+  });
+  stage.addEventListener('pointerleave', () => { tx = 0; ty = 0; });
+
+  const tmp = new THREE.Vector3();
+  let visible = true, raf = 0;
+  const t0 = performance.now();
+  function step(t) {
+   const s = t / 1000;
+   packets.forEach((p, k) => {
+    p.t = (p.t + p.s * p.dir + 1) % 1;
+    p.c.getPoint(p.t, tmp).toArray(pPos, k * 3);
+   });
+   pGeo.attributes.position.needsUpdate = true;
+   ledMat.opacity = .55 + .45 * Math.sin(s * 3);
+   mx += (tx - mx) * .05; my += (ty - my) * .05;
+   world.rotation.y = Math.sin(s * .18) * .38 + mx * .5;
+   world.rotation.x = my * .12;
+   world.updateMatrixWorld();
+   renderer.render(scene, camera);
+   tags.forEach(g => {
+    tmp.copy(g.v).applyMatrix4(world.matrixWorld).project(camera);
+    g.el.style.transform = `translate(${(tmp.x * .5 + .5) * W}px,${(-tmp.y * .5 + .5) * H}px) translate(-50%,-100%)`;
+   });
+  }
+  function loop(t) {
+   raf = 0;
+   if (!visible || document.hidden) return;
+   step(t - t0);
+   raf = requestAnimationFrame(loop);
+  }
+  const rs = new ResizeObserver(() => { size(); if (reduce) step(0); }); rs.observe(stage); size();
+  const io = new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible && !raf && !reduce) raf = requestAnimationFrame(loop); });
+  io.observe(stage);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && visible && !raf && !reduce) raf = requestAnimationFrame(loop); });
+  if (reduce) step(0); else raf = requestAnimationFrame(loop);
+ } else {
+  stage.style.backgroundImage = 'radial-gradient(circle at 50% 50%, color-mix(in srgb, currentColor 22%, transparent), transparent 60%)';
+ }
+}
+</script>
+</body>
+</html>

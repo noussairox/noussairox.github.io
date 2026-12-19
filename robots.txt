@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noussairox.github.io/sitemap.xml
