@@ -534,7 +534,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   world.add(new THREE.Points(ledGeo, ledMat));
 
   const links = [
-   {a:0, b:1, h:1.7, name:'GoldenGate', n:9},
+   {a:0, b:1, h:1.1, name:'GoldenGate', n:9},
    {a:1, b:2, h:1.3, name:'', n:6},
    {a:0, b:2, h:1.3, name:'', n:6}
   ];
@@ -545,7 +545,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
    L.curve = new THREE.QuadraticBezierCurve3(A, M, B);
    world.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(L.curve.getPoints(60)), line(.45)));
    for (let k = 0; k < L.n; k++) packets.push({c:L.curve, t:k / L.n, dir:k % 2 ? 1 : -1, s:.0035 + Math.random() * .002});
-   L.mid = L.curve.getPoint(.5).add(new THREE.Vector3(0, .25, 0));
+   L.mid = L.curve.getPoint(.5).add(new THREE.Vector3(0, -.35, .6));
   });
   const pGeo = new THREE.BufferGeometry(), pPos = new Float32Array(packets.length * 3);
   pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
